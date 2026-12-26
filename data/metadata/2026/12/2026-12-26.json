@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "captured_at_utc": "2026-12-26T08:37:28.592283Z",
+  "source_requested_url": "https://varolista.neak.gov.hu/varolista_pub/varolistak-teteles-lekerdezese/?tk=MIND",
+  "source_final_url": "https://varolista.neak.gov.hu/varolista_pub/varolistak-teteles-lekerdezese/?tk=MIND",
+  "source_sha256": "8f1fa82a8818781fdd7cc78657668a9cec7c134a827ba7256291fb070c26204f",
+  "source_bytes": 50059,
+  "http_status": 200,
+  "parser_version": "0.1.0",
+  "row_count": 125,
+  "quality_flag_counts": {
+    "HIGH_MEAN_MEDIAN_GAP": 35,
+    "LOW_SAMPLE": 6,
+    "STRONGLY_SKEWED": 11
+  }
+}
